@@ -38,25 +38,25 @@ export const WORKOUT_DAYS = rawSchedule.map(
     ({ day, pushups, plank, squats }) => ({
         day,
         exercises: [
-            { id: "pushups", name: "Pushups", target: `${pushups} reps` },
-            { id: "plank", name: "Plank", target: `${plank} sec` },
-            { id: "squats", name: "Squats", target: `${squats} reps` },
             {
                 id: "frontCrunches",
                 name: "Front Crunches",
                 target: `${pushups} reps`,
             },
+            { id: "pushups", name: "Pushups", target: `${pushups} reps` },
             {
                 id: "backCrunches",
                 name: "Back Crunches",
                 target: `${pushups} reps`,
             },
+            { id: "squats", name: "Squats", target: `${squats} reps` },
+            { id: "curls", name: "Curls (10 lb)", target: `${pushups} reps` },
             {
                 id: "sideCrunches",
                 name: "Side Crunches",
                 target: `${pushups} reps`,
             },
-            { id: "curls", name: "Curls (10 lb)", target: `${pushups} reps` },
+            { id: "plank", name: "Plank", target: `${plank} sec` },
         ],
     }),
 )
